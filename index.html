@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberShield | درعك الرقمي</title>
+
+  <!-- ملف CSS (بننشئه بعد شوي) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">CyberShield</a>
+
+      <button class="menu-btn" aria-label="فتح القائمة" onclick="toggleMenu()">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#threats">التهديدات</a></li>
+        <li><a href="#tips">نصائح الحماية</a></li>
+        <li><a href="#quiz">اختبار</a></li>
+        <li><a href="#contact">تواصل</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO / HEADER -->
+  <header class="hero" id="home">
+    <div class="hero-overlay">
+      <div class="container hero-content">
+        <h1>اختراق واحد… قد يسرق كل شيء</h1>
+        <p>موقع توعوي يشرح أشهر الهجمات وكيف تحمي حساباتك وبياناتك بخطوات بسيطة.</p>
+
+        <div class="hero-actions">
+          <a class="btn" href="#tips">ابدأ الآن</a>
+          <a class="btn btn-outline" href="#quiz">جرّب الاختبار</a>
+        </div>
+
+        <div class="hero-badges">
+          <span>✅ محتوى مبسّط</span>
+          <span>✅ نصائح عملية</span>
+          <span>✅ اختبار تفاعلي</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- THREATS -->
+  <section class="section" id="threats">
+    <div class="container">
+      <h2 class="section-title">أشهر التهديدات السيبرانية</h2>
+      <p class="section-subtitle">اعرف العدو… قبل ما يضغط أنت على الرابط 😄</p>
+
+      <div class="grid">
+        <article class="card">
+          <img src="phishing.jpg" alt="Phishing" />
+          <h3>Phishing</h3>
+          <p>رسائل وروابط مزيفة هدفها سرقة بياناتك وكلمات المرور.</p>
+        </article>
+
+        <article class="card">
+          <img src="malware.jpg" alt="Malware" />
+          <h3>Malware</h3>
+          <p>برامج خبيثة تتجسس أو تتلف جهازك أو تسرق ملفاتك.</p>
+        </article>
+
+        <article class="card">
+          <img src="social.jpg" alt="Social Engineering" />
+          <h3>Social Engineering</h3>
+          <p>خداع نفسي لإقناعك تكشف معلوماتك بنفسك.</p>
+        </article>
+
+        <article class="card">
+          <img src="password.jpg" alt="Password Attacks" />
+          <h3>Password Attacks</h3>
+          <p>محاولات كسر كلمات المرور بالتخمين أو التسريب.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section class="section alt" id="tips">
+    <div class="container">
+      <h2 class="section-title">نصائح حماية سريعة</h2>
+      <p class="section-subtitle">أربع خطوات تخليك “صعب المراس” 😎</p>
+
+      <div class="tips">
+        <div class="tip">
+          <h3>استخدم كلمة مرور قوية</h3>
+          <p>خليها طويلة وفيها حروف وأرقام ورموز، ولا تعيد نفس كلمة السر.</p>
+        </div>
+
+        <div class="tip">
+          <h3>فعّل التحقق الثنائي (2FA)</h3>
+          <p>حتى لو انسرقت كلمة المرور، ما يدخلوا بدون رمز التحقق.</p>
+        </div>
+
+        <div class="tip">
+          <h3>لا تضغط أي رابط</h3>
+          <p>تأكد من المصدر والدومين، وابتعد عن الروابط الغريبة.</p>
+        </div>
+
+        <div class="tip">
+          <h3>حدّث جهازك باستمرار</h3>
+          <p>التحديثات تقفل ثغرات، لا تخلّيها “مفتوحة للهواء”.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="section" id="quiz">
+    <div class="container">
+      <h2 class="section-title">اختبار سريع</h2>
+      <p class="section-subtitle">جاوب 5 أسئلة… وشوف مستواك 🔥</p>
+
+      <div class="quiz-box">
+        <p><strong>جاهز؟</strong> اضغط زر البدء.</p>
+        <a class="btn" href="quiz.html">ابدأ الاختبار</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section alt" id="contact">
+    <div class="container">
+      <h2 class="section-title">تواصل</h2>
+      <p class="section-subtitle">اقتراح؟ ملاحظة؟ ولا تبغى تضيف قسم جديد؟</p>
+
+      <form class="form">
+        <div class="form-row">
+          <label>الاسم</label>
+          <input type="text" placeholder="اكتب اسمك" required />
+        </div>
+
+        <div class="form-row">
+          <label>البريد</label>
+          <input type="email" placeholder="name@email.com" required />
+        </div>
+
+        <div class="form-row">
+          <label>الرسالة</label>
+          <textarea rows="4" placeholder="اكتب رسالتك..." required></textarea>
+        </div>
+
+        <button class="btn" type="submit">إرسال</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2025 CyberShield — مشروع توعوي للأمن السيبراني</p>
+      <p class="small">تم تصميم الموقع ليعمل على الجوال والكمبيوتر (Responsive Design).</p>
+    </div>
+  </footer>
+
+  <script src="quiz.js">
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("open");
+    }
+  </script>
+</body>
+</html>

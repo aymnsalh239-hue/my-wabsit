@@ -1,0 +1,361 @@
+/* =============== RESET + BASE =============== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body{
+  font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+  line-height: 1.7;
+  background: #0b0f17;
+  color: #e8eefc;
+}
+img{ width: 100%; display: block; }
+a{ color: inherit; text-decoration: none; }
+.container{
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+/* =============== NAVBAR =============== */
+.nav{
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(10, 14, 22, 0.75);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.nav-inner{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+}
+.brand{
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  font-size: 1.1rem;
+}
+.nav-links{
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.nav-links a{
+  opacity: 0.9;
+  padding: 8px 10px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+.nav-links a:hover{
+  background: rgba(255,255,255,0.08);
+  opacity: 1;
+}
+.menu-btn{
+  display: none;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* =============== HERO =============== */
+.hero{
+  min-height: 92vh;
+  background: url("../images/hero.jpg") center/cover no-repeat;
+  position: relative;
+}
+.hero-overlay{
+  min-height: 92vh;
+  background: linear-gradient(
+    180deg,
+    rgba(0,0,0,0.55) 0%,
+    rgba(0,0,0,0.75) 55%,
+    rgba(11,15,23,0.98) 100%
+  );
+  display: flex;
+  align-items: center;
+}
+.hero-content{
+  padding: 70px 0 50px;
+  text-align: center;
+}
+.hero h1{
+  font-size: clamp(1.9rem, 3.2vw, 3.2rem);
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+.hero p{
+  max-width: 720px;
+  margin: 0 auto 22px;
+  opacity: 0.92;
+  font-size: 1.05rem;
+}
+
+/* Buttons */
+.btn{
+  display: inline-block;
+  background: #1f6feb;
+  padding: 12px 20px;
+  border-radius: 14px;
+  font-weight: 700;
+  border: 1px solid rgba(255,255,255,0.12);
+  transition: 0.2s;
+}
+.btn:hover{ transform: translateY(-1px); filter: brightness(1.05); }
+.btn:active{ transform: translateY(0px); }
+
+.btn-outline{
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.25);
+}
+
+.hero-actions{
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.hero-badges{
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  opacity: 0.95;
+}
+.hero-badges span{
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.10);
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 0.92rem;
+}
+
+/* =============== SECTIONS =============== */
+.section{
+  padding: 70px 0;
+}
+.section.alt{
+  background: rgba(255,255,255,0.03);
+  border-top: 1px solid rgba(255,255,255,0.06);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.section-title{
+  font-size: 1.7rem;
+  margin-bottom: 8px;
+  font-weight: 900;
+}
+.section-subtitle{
+  opacity: 0.85;
+  margin-bottom: 26px;
+}
+
+/* =============== GRID CARDS =============== */
+.grid{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.card{
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: 0.2s;
+}
+.card:hover{
+  transform: translateY(-3px);
+  background: rgba(255,255,255,0.075);
+}
+.card img{
+  height: 160px;
+  object-fit: cover;
+}
+.card h3{
+  padding: 14px 14px 6px;
+  font-weight: 900;
+  font-size: 1.1rem;
+}
+.card p{
+  padding: 0 14px 16px;
+  opacity: 0.9;
+  font-size: 0.95rem;
+}
+
+/* =============== TIPS =============== */
+.tips{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+.tip{
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 18px;
+  padding: 16px;
+}
+.tip h3{
+  font-weight: 900;
+  margin-bottom: 6px;
+}
+.tip p{
+  opacity: 0.9;
+}
+
+/* =============== QUIZ BOX =============== */
+.quiz-box{
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 18px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.quiz-box p{ opacity: 0.92; }
+
+/* =============== FORM =============== */
+.form{
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 18px;
+  padding: 18px;
+  max-width: 650px;
+}
+.form-row{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+label{ opacity: 0.9; font-weight: 700; }
+input, textarea{
+  background: rgba(0,0,0,0.25);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: #fff;
+  border-radius: 14px;
+  padding: 12px 12px;
+  outline: none;
+}
+input:focus, textarea:focus{
+  border-color: rgba(31, 111, 235, 0.8);
+  box-shadow: 0 0 0 3px rgba(31, 111, 235, 0.2);
+}
+
+/* =============== FOOTER =============== */
+.footer{
+  padding: 26px 0;
+  background: rgba(0,0,0,0.35);
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+.footer-inner{
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.small{ opacity: 0.75; font-size: 0.9rem; }
+
+/* =============== RESPONSIVE =============== */
+@media (max-width: 980px){
+  .grid{ grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 760px){
+  .menu-btn{ display: inline-block; }
+  .nav-links{
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    padding: 10px 0 14px;
+    gap: 6px;
+  }
+  .nav-links.open{ display: flex; }
+  .nav-inner{ flex-wrap: wrap; }
+
+  .tips{ grid-template-columns: 1fr; }
+  .quiz-box{ justify-content: center; text-align: center; }
+}
+@media (max-width: 480px){
+  .card img{ height: 140px; }
+}
+/* ===== Quiz Page Styles ===== */
+.quiz-page{
+  display: grid;
+  gap: 16px;
+  max-width: 800px;
+}
+
+.quiz-card, .result-card{
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 18px;
+  padding: 18px;
+}
+
+.quiz-top{
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.pill{
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 0.92rem;
+}
+.pill-soft{ opacity: 0.9; }
+
+.quiz-question{
+  font-size: 1.2rem;
+  font-weight: 900;
+  margin: 10px 0 14px;
+}
+
+.answers{
+  display: grid;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.answer-btn{
+  text-align: right;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(0,0,0,0.25);
+  color: #fff;
+  cursor: pointer;
+  transition: 0.15s;
+}
+.answer-btn:hover{ transform: translateY(-1px); }
+.answer-btn.selected{
+  border-color: rgba(31,111,235,0.9);
+  box-shadow: 0 0 0 3px rgba(31,111,235,0.18);
+}
+.answer-btn.correct{
+  border-color: rgba(0,255,160,0.55);
+  box-shadow: 0 0 0 3px rgba(0,255,160,0.15);
+}
+.answer-btn.wrong{
+  border-color: rgba(255,80,80,0.6);
+  box-shadow: 0 0 0 3px rgba(255,80,80,0.12);
+}
+
+.quiz-actions, .result-actions{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.result-text{ opacity: 0.9; margin: 10px 0 16px; }
+.quiz-card{outline: 5px solid red ;}

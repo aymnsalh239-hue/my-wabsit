@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberShield | اختبار الأمن السيبراني</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">CyberShield</a>
+
+      <button class="menu-btn" aria-label="فتح القائمة" onclick="toggleMenu()">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#home">الرئيسية</a></li>
+        <li><a href="index.html#threats">التهديدات</a></li>
+        <li><a href="index.html#tips">النصائح</a></li>
+        <li><a href="quiz.html">اختبار</a></li>
+        <li><a href="index.html#contact">تواصل</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">اختبار سريع للأمن السيبراني</h2>
+      <p class="section-subtitle">5 أسئلة… والنتيجة بتطلع لك فورًا 🔥</p>
+
+      <div class="quiz-page">
+        <!-- صندوق السؤال -->
+        <div class="quiz-card">
+          <div class="quiz-top">
+            <span id="qCounter" class="pill">سؤال 1 من 5</span>
+            <span id="scoreLive" class="pill pill-soft">النتيجة: 0</span>
+          </div>
+
+          <h3 id="questionText" class="quiz-question">...</h3>
+
+          <div id="answersBox" class="answers">
+            <!-- الأجوبة تُضاف من JS -->
+          </div>
+
+          <div class="quiz-actions">
+            <button class="btn btn-outline" id="prevBtn" type="button">السابق</button>
+            <button class="btn" id="nextBtn" type="button">التالي</button>
+          </div>
+        </div>
+
+        <!-- صندوق النتيجة -->
+        <div class="result-card" id="resultCard" style="display:none;">
+          <h3 id="resultTitle">نتيجتك</h3>
+          <p id="resultText" class="result-text"></p>
+
+          <div class="result-actions">
+            <button class="btn" id="restartBtn" type="button">إعادة الاختبار</button>
+            <a class="btn btn-outline" href="index.html">العودة للرئيسية</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("open");
+    }
+  </script>
+
+  <!-- ملف الجافا -->
+  <script src="quiz.js"></script>
+</body>
+</html>
